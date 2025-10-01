@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задание 1-8</title>
+  <script>
+	  let surname = "Карамзин";
+	  let name = "Виктор";
+	  let patronymic = "Геннадьевич";
+	  let occupation = "Преподаватель специальных дисциплин";
+	  let degree = "Высшее";
+	  let category = "Первая";
+	  let education = "Московский государственный институт электронной техники (технический университет)";
+	  let discipline = "Информатика";
+   </script>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .content {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .content p {
+      margin: 0 0 10px;
+      text-indent: 20px;
+    }
+  </style>
+</head>
+<body>
+	<header>
+		<h1 align="center">Информация о педагоге</h1>
+	</header>
+
+	<div class="content">
+		<script>
+			document.write("<p><b>" + surname + " " + name + " " + patronymic + "</b></p>");
+			document.write("<p>Должность: " + occupation + ".</p>");
+			document.write("<p>Уровень образования: " + degree + ".</p>");
+			document.write("<p>Категория: " + category + ".</p>");
+			document.write("<p>Образование: " + education + ".</p>");
+			document.write("<p>Дисциплина: " + discipline + ".</p>");
+		</script>
+	</div>
+</body>
+</html>
